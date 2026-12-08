@@ -1,0 +1,102 @@
+provider_id,facility_id,dept_id,specialty,provider_type
+PR001,F01,F01-MED,Medicine,Physician
+PR002,F01,F01-MED,Medicine,Advanced practice provider
+PR003,F01,F01-MED,Medicine,Physician
+PR004,F01,F01-MED,Medicine,Physician
+PR005,F01,F01-MED,Medicine,Physician
+PR006,F01,F01-MED,Medicine,Advanced practice provider
+PR007,F01,F01-MED,Medicine,Physician
+PR008,F01,F01-MED,Medicine,Physician
+PR009,F01,F01-SURG,General Surgery,Physician
+PR010,F01,F01-SURG,General Surgery,Physician
+PR011,F01,F01-SURG,General Surgery,Physician
+PR012,F01,F01-SURG,General Surgery,Advanced practice provider
+PR013,F01,F01-SURG,General Surgery,Physician
+PR014,F01,F01-CARD,Cardiology,Advanced practice provider
+PR015,F01,F01-CARD,Cardiology,Physician
+PR016,F01,F01-CARD,Cardiology,Advanced practice provider
+PR017,F01,F01-CARD,Cardiology,Physician
+PR018,F01,F01-CARD,Cardiology,Physician
+PR019,F01,F01-ORTH,Orthopedics,Advanced practice provider
+PR020,F01,F01-ORTH,Orthopedics,Physician
+PR021,F01,F01-ORTH,Orthopedics,Physician
+PR022,F01,F01-ORTH,Orthopedics,Physician
+PR023,F01,F01-ORTH,Orthopedics,Physician
+PR024,F01,F01-ICU,Intensive Care,Advanced practice provider
+PR025,F01,F01-ICU,Intensive Care,Advanced practice provider
+PR026,F01,F01-ICU,Intensive Care,Physician
+PR027,F01,F01-ED,Emergency Department,Physician
+PR028,F01,F01-ED,Emergency Department,Advanced practice provider
+PR029,F01,F01-ED,Emergency Department,Physician
+PR030,F01,F01-ED,Emergency Department,Physician
+PR031,F01,F01-ED,Emergency Department,Physician
+PR032,F01,F01-OPS,Outpatient Surgery,Physician
+PR033,F01,F01-OPS,Outpatient Surgery,Physician
+PR034,F01,F01-OPS,Outpatient Surgery,Physician
+PR035,F01,F01-OPC,Outpatient Clinic & Infusion,Advanced practice provider
+PR036,F01,F01-OPC,Outpatient Clinic & Infusion,Physician
+PR037,F01,F01-OPC,Outpatient Clinic & Infusion,Advanced practice provider
+PR038,F02,F02-MED,Medicine,Advanced practice provider
+PR039,F02,F02-MED,Medicine,Physician
+PR040,F02,F02-MED,Medicine,Physician
+PR041,F02,F02-MED,Medicine,Physician
+PR042,F02,F02-MED,Medicine,Advanced practice provider
+PR043,F02,F02-MED,Medicine,Physician
+PR044,F02,F02-MED,Medicine,Physician
+PR045,F02,F02-MED,Medicine,Physician
+PR046,F02,F02-SURG,General Surgery,Advanced practice provider
+PR047,F02,F02-SURG,General Surgery,Physician
+PR048,F02,F02-SURG,General Surgery,Advanced practice provider
+PR049,F02,F02-SURG,General Surgery,Physician
+PR050,F02,F02-SURG,General Surgery,Advanced practice provider
+PR051,F02,F02-CARD,Cardiology,Advanced practice provider
+PR052,F02,F02-CARD,Cardiology,Physician
+PR053,F02,F02-CARD,Cardiology,Physician
+PR054,F02,F02-CARD,Cardiology,Physician
+PR055,F02,F02-CARD,Cardiology,Physician
+PR056,F02,F02-ORTH,Orthopedics,Physician
+PR057,F02,F02-ORTH,Orthopedics,Physician
+PR058,F02,F02-ORTH,Orthopedics,Physician
+PR059,F02,F02-ORTH,Orthopedics,Physician
+PR060,F02,F02-ORTH,Orthopedics,Physician
+PR061,F02,F02-ICU,Intensive Care,Advanced practice provider
+PR062,F02,F02-ICU,Intensive Care,Physician
+PR063,F02,F02-ICU,Intensive Care,Physician
+PR064,F02,F02-ED,Emergency Department,Advanced practice provider
+PR065,F02,F02-ED,Emergency Department,Physician
+PR066,F02,F02-ED,Emergency Department,Physician
+PR067,F02,F02-ED,Emergency Department,Advanced practice provider
+PR068,F02,F02-ED,Emergency Department,Physician
+PR069,F02,F02-OPS,Outpatient Surgery,Physician
+PR070,F02,F02-OPS,Outpatient Surgery,Physician
+PR071,F02,F02-OPS,Outpatient Surgery,Advanced practice provider
+PR072,F02,F02-OPC,Outpatient Clinic & Infusion,Physician
+PR073,F02,F02-OPC,Outpatient Clinic & Infusion,Physician
+PR074,F02,F02-OPC,Outpatient Clinic & Infusion,Physician
+PR075,F03,F03-MED,Medicine,Physician
+PR076,F03,F03-MED,Medicine,Physician
+PR077,F03,F03-MED,Medicine,Physician
+PR078,F03,F03-MED,Medicine,Physician
+PR079,F03,F03-MED,Medicine,Physician
+PR080,F03,F03-MED,Medicine,Physician
+PR081,F03,F03-MED,Medicine,Advanced practice provider
+PR082,F03,F03-MED,Medicine,Physician
+PR083,F03,F03-SURG,General Surgery,Physician
+PR084,F03,F03-SURG,General Surgery,Advanced practice provider
+PR085,F03,F03-SURG,General Surgery,Physician
+PR086,F03,F03-SURG,General Surgery,Physician
+PR087,F03,F03-SURG,General Surgery,Physician
+PR088,F03,F03-ICU,Intensive Care,Physician
+PR089,F03,F03-ICU,Intensive Care,Advanced practice provider
+PR090,F03,F03-ICU,Intensive Care,Advanced practice provider
+PR091,F03,F03-ED,Emergency Department,Physician
+PR092,F03,F03-ED,Emergency Department,Advanced practice provider
+PR093,F03,F03-ED,Emergency Department,Advanced practice provider
+PR094,F03,F03-ED,Emergency Department,Physician
+PR095,F03,F03-ED,Emergency Department,Advanced practice provider
+PR096,F03,F03-OPS,Outpatient Surgery,Physician
+PR097,F03,F03-OPS,Outpatient Surgery,Physician
+PR098,F03,F03-OPS,Outpatient Surgery,Physician
+PR099,F03,F03-OPC,Outpatient Clinic & Infusion,Physician
+PR100,F03,F03-OPC,Outpatient Clinic & Infusion,Physician
+PR101,F03,F03-OPC,Outpatient Clinic & Infusion,Advanced practice provider

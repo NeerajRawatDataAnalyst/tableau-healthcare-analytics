@@ -1,0 +1,8 @@
+denial_reason_code,denial_reason,denial_category
+CO-16,Missing or incomplete information,Front end / registration
+CO-197,Precertification / prior authorization absent,Access / authorization
+CO-50,Not deemed medically necessary,Clinical documentation
+CO-11,Diagnosis inconsistent with procedure,Coding
+CO-29,Timely filing limit expired,Billing
+CO-18,Duplicate claim,Billing
+CO-27,Coverage terminated before service,Eligibility

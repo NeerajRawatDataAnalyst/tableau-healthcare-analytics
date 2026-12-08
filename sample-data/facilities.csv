@@ -1,0 +1,4 @@
+facility_id,facility_name,setting,or_rooms,staffed_beds
+F01,Hospital North (synthetic),Urban teaching,4,104
+F02,Hospital Central (synthetic),Urban community,3,80
+F03,Hospital South (synthetic),Rural community,2,40

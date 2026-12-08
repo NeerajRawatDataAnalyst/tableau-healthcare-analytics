@@ -1,0 +1,32 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Local databases / scratch
+*.duckdb
+*.duckdb.wal
+tmp/
+tools/_pages/
+
+# Secrets and local config (never commit)
+.env
+.env.*
+*.pem
+*.pfx
+.claude/settings.local.json
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Tableau binaries are not committed in this repo (design specs only)
+*.twbx
+*.tdsx
+*.hyper

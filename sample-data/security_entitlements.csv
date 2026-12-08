@@ -1,0 +1,7 @@
+username,facility_id,role
+network_executive,ALL,Executive
+rcm_analyst,ALL,Revenue cycle
+quality_analyst,ALL,Quality
+f01_operations_mgr,F01,Facility manager
+f02_operations_mgr,F02,Facility manager
+f03_operations_mgr,F03,Facility manager

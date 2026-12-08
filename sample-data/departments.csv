@@ -1,0 +1,23 @@
+dept_id,facility_id,unit_code,unit_name,staffed_beds,is_inpatient_unit
+F01-MED,F01,MED,Medicine,52,1
+F01-SURG,F01,SURG,General Surgery,16,1
+F01-CARD,F01,CARD,Cardiology,16,1
+F01-ORTH,F01,ORTH,Orthopedics,10,1
+F01-ICU,F01,ICU,Intensive Care,10,1
+F01-ED,F01,ED,Emergency Department,0,0
+F01-OPS,F01,OPS,Outpatient Surgery,0,0
+F01-OPC,F01,OPC,Outpatient Clinic & Infusion,0,0
+F02-MED,F02,MED,Medicine,40,1
+F02-SURG,F02,SURG,General Surgery,12,1
+F02-CARD,F02,CARD,Cardiology,12,1
+F02-ORTH,F02,ORTH,Orthopedics,8,1
+F02-ICU,F02,ICU,Intensive Care,8,1
+F02-ED,F02,ED,Emergency Department,0,0
+F02-OPS,F02,OPS,Outpatient Surgery,0,0
+F02-OPC,F02,OPC,Outpatient Clinic & Infusion,0,0
+F03-MED,F03,MED,Medicine,26,1
+F03-SURG,F03,SURG,General Surgery,8,1
+F03-ICU,F03,ICU,Intensive Care,6,1
+F03-ED,F03,ED,Emergency Department,0,0
+F03-OPS,F03,OPS,Outpatient Surgery,0,0
+F03-OPC,F03,OPC,Outpatient Clinic & Infusion,0,0

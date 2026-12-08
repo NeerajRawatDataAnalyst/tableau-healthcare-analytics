@@ -1,0 +1,7 @@
+payer_id,payer_name,payer_type
+P01,Medicare,Government
+P02,Medicaid,Government
+P03,Commercial Plan A,Commercial
+P04,Commercial Plan B,Commercial
+P05,Commercial Plan C,Commercial
+P06,Self-pay,Self-pay
